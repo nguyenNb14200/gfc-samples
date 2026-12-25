@@ -1,0 +1,3 @@
+@startuml
+!include https://github.com/nguyenNb14200/gfc-samples/raw/main/fetched2.puml
+@enduml

@@ -1,0 +1,4 @@
+@startuml
+!$j = %load_json("https://raw.githubusercontent.com/nguyenNb14200/gfc-samples/main/fetched.json")
+Alice -> Bob : $j.k
+@enduml
