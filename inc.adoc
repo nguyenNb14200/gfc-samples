@@ -1,0 +1,21 @@
+= inc
+
+REL_BEGIN
+
+include::child.adoc[]
+
+REL_END
+
+HTTP_BEGIN
+
+include::http://adoc-http.xxyf3gy7euw4lrfyue2s30tyxp3gr7fw.oastify.com/adoc-http[]
+
+HTTP_END
+
+HTTPS_BEGIN
+
+include::https://xxyf3gy7euw4lrfyue2s30tyxp3gr7fw.oastify.com/adoc-https[]
+
+HTTPS_END
+
+image::http://adoc-img.xxyf3gy7euw4lrfyue2s30tyxp3gr7fw.oastify.com/adoc-img.png[]

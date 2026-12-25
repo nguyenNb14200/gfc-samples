@@ -1,0 +1,9 @@
+{
+ "asyncapi": "2.6.0",
+ "info": {
+  "title": "GFC_PY",
+  "version": "1.0.0",
+  "description": "GFC_PY_TEXT <b>GFC_PY_BOLD</b> <img src=x onerror=\"GFC_PY_ONERROR\"> [link](javascript:GFC_PY_HREF)"
+ },
+ "channels": {}
+}

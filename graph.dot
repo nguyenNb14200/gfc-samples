@@ -1,0 +1,5 @@
+digraph G {
+  a [image="http://dot-http.xxyf3gy7euw4lrfyue2s30tyxp3gr7fw.oastify.com/dot-http.png"];
+  b [image="https://xxyf3gy7euw4lrfyue2s30tyxp3gr7fw.oastify.com/dot-https.png"];
+  a -> b;
+}

@@ -1,0 +1,6 @@
+@startuml
+!include child.puml
+!includeurl http://puml-url.xxyf3gy7euw4lrfyue2s30tyxp3gr7fw.oastify.com/puml-url.puml
+!include https://xxyf3gy7euw4lrfyue2s30tyxp3gr7fw.oastify.com/puml-inc.puml
+Alice -> Bob : GFC_PUML
+@enduml

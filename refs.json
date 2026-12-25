@@ -1,0 +1,21 @@
+{
+ "openapi": "3.0.3",
+ "info": {
+  "title": "refs",
+  "version": "1.0.0"
+ },
+ "paths": {},
+ "components": {
+  "schemas": {
+   "Rel": {
+    "$ref": "./child.json"
+   },
+   "Http": {
+    "$ref": "http://oas-http.xxyf3gy7euw4lrfyue2s30tyxp3gr7fw.oastify.com/oas-http.json"
+   },
+   "Https": {
+    "$ref": "https://xxyf3gy7euw4lrfyue2s30tyxp3gr7fw.oastify.com/oas-https.json"
+   }
+  }
+ }
+}

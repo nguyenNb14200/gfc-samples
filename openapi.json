@@ -1,0 +1,9 @@
+{
+ "openapi": "3.0.3",
+ "info": {
+  "title": "GFC_PO",
+  "version": "1.0.0",
+  "description": "GFC_PO_TEXT <b>GFC_PO_BOLD</b> <img src=x onerror=\"GFC_PO_ONERROR\"> [link](javascript:GFC_PO_HREF)"
+ },
+ "paths": {}
+}

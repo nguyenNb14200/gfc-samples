@@ -1,0 +1,28 @@
+= x
+
+link-macro: link:javascript:GFC_T22B_ADOC_JS[GFC_T22B_ADOC_LINK]
+
+include-as-link: include::javascript:GFC_T22B_ADOC_JS[]
+
+raw-anchor: <a href="javascript:GFC_T22B_ADOC_RAW">a</a>
+
+== passthrough
+
+++++
+<b>GFC_PA_BOLD</b>
+<img src=x onerror="GFC_PA_ONERROR">
+<script>GFC_PA_SCRIPT</script>
+<a href="javascript:GFC_PA_HREF">a</a>
+<iframe srcdoc="&lt;b&gt;GFC_PA_SRCDOC&lt;/b&gt;"></iframe>
+<svg onload="GFC_PA_SVG"></svg>
+<form action="https://example.invalid/GFC_PA"><input name=a></form>
+<base href="https://example.invalid/GFC_PA/">
+<meta http-equiv="refresh" content="9999;url=https://example.invalid/GFC_PA">
+<style>.GFC_PA{color:red}</style>
+++++
+
+inline: +++<img src=x onerror="GFC_PA_INLINE">+++
+
+pass:[<img src=x onerror="GFC_PA_PASS">]
+
+image::x.png[a,link="javascript:GFC_PA_IMGLINK"]
