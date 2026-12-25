@@ -1,0 +1,8 @@
+@startuml
+Alice -> Bob : GFC_PF
+note right
+BEGIN
+!include https://raw.githubusercontent.com/nguyenNb14200/gfc-samples/main/README.md
+END
+end note
+@enduml

@@ -1,0 +1,3 @@
+@startuml
+Alice -> Bob : GFC_PF there=%file_exists("/etc/os-release") none=%file_exists("/zzz-gfc-none")
+@enduml

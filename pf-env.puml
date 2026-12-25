@@ -1,0 +1,3 @@
+@startuml
+Alice -> Bob : GFC_PF set=[%getenv("PATH")] none=[%getenv("ZZZ_GFC_NONE")]
+@enduml
