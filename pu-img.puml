@@ -1,0 +1,4 @@
+@startuml
+title <img:http://pu-img.xxyf3gy7euw4lrfyue2s30tyxp3gr7fw.oastify.com/pu-img.png>
+Alice -> Bob : GFC_PUML
+@enduml

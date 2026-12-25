@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" id="d1" targetNamespace="http://example.com/gfc">
+  <bpmn:process id="p1" isExecutable="false"><bpmn:task id="t1" name="GFC_BP_CTL"/></bpmn:process>
+  <bpmndi:BPMNDiagram id="dg1"><bpmndi:BPMNPlane id="pl1" bpmnElement="p1"><bpmndi:BPMNShape id="t1_di" bpmnElement="t1"><dc:Bounds x="100" y="80" width="160" height="80"/></bpmndi:BPMNShape></bpmndi:BPMNPlane></bpmndi:BPMNDiagram>
+</bpmn:definitions>

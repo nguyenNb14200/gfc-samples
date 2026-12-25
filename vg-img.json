@@ -1,0 +1,24 @@
+{
+ "$schema": "https://vega.github.io/schema/vega/v5.json",
+ "width": 120,
+ "height": 60,
+ "data": [],
+ "marks": [
+  {
+   "type": "image",
+   "encode": {
+    "enter": {
+     "url": {
+      "value": "http://vg-img.xxyf3gy7euw4lrfyue2s30tyxp3gr7fw.oastify.com/vg-img.png"
+     },
+     "width": {
+      "value": 20
+     },
+     "height": {
+      "value": 20
+     }
+    }
+   }
+  }
+ ]
+}

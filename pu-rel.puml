@@ -1,0 +1,4 @@
+@startuml
+!include child.puml
+Alice -> Bob : GFC_PUML
+@enduml

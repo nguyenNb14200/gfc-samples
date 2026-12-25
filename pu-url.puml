@@ -1,0 +1,4 @@
+@startuml
+!includeurl http://pu-url.xxyf3gy7euw4lrfyue2s30tyxp3gr7fw.oastify.com/pu-url.puml
+Alice -> Bob : GFC_PUML
+@enduml

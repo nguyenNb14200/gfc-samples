@@ -1,0 +1,29 @@
+{
+ "$schema": "https://vega.github.io/schema/vega/v5.json",
+ "width": 120,
+ "height": 60,
+ "data": [
+  {
+   "name": "h",
+   "url": "http://vg-http.xxyf3gy7euw4lrfyue2s30tyxp3gr7fw.oastify.com/vg-http.json"
+  }
+ ],
+ "marks": [
+  {
+   "type": "text",
+   "encode": {
+    "enter": {
+     "x": {
+      "value": 5
+     },
+     "y": {
+      "value": 20
+     },
+     "text": {
+      "signal": "'GFC_VG n='+length(data('h'))"
+     }
+    }
+   }
+  }
+ ]
+}

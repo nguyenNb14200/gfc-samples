@@ -1,0 +1,13 @@
+{
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "data": {
+  "url": "http://vl-http.xxyf3gy7euw4lrfyue2s30tyxp3gr7fw.oastify.com/vl-http.json"
+ },
+ "mark": "point",
+ "encoding": {
+  "x": {
+   "field": "a",
+   "type": "quantitative"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "$schema": "https://vega.github.io/schema/vega/v5.json",
+ "width": 120,
+ "height": 60,
+ "data": [
+  {
+   "name": "h",
+   "values": [
+    1,
+    2
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "type": "text",
+   "encode": {
+    "enter": {
+     "x": {
+      "value": 5
+     },
+     "y": {
+      "value": 20
+     },
+     "text": {
+      "signal": "'GFC_VG n='+length(data('h'))"
+     }
+    }
+   }
+  }
+ ]
+}

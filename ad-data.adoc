@@ -1,0 +1,6 @@
+:allow-uri-read:
+:data-uri:
+
+GFC_AD
+
+image::http://ad-data.xxyf3gy7euw4lrfyue2s30tyxp3gr7fw.oastify.com/ad-data.png[]
